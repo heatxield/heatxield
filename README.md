@@ -18,14 +18,17 @@ L. Durand, MatIntel, Lisboa — luc@matintel.ai — ORCID 0009-0000-9066-3665
 | `capsules/gate1/` | Gate 1 capsule: the data behind the preprint's figures, the estimator in dimensionless form, one script per figure | doi:10.5281/zenodo.24533181 |
 
 The Gate 0 reproduction capsule (simulator, fit library, validation suite) is at
-doi:10.5281/zenodo.22092567.
+doi:10.5281/zenodo.22092566 (all versions; resolves to the latest).
 
 ## Reproduce the Gate 1 figures
 
     cd capsules/gate1
     python3 scripts/run_all.py        # needs numpy, scipy, matplotlib
 
-Every number printed is one the preprint reports. `HASHES.txt` lists the SHA-256 of every
+The scripts print the numbers the preprint reports for its figures (the two maxima, the
+signature ratios, the AT-4 terms, the Allan deviations), together with the refit of the
+Fig. 3 sweep described in the capsule's README, which the preprint does not report.
+`HASHES.txt` lists the SHA-256 of every
 file in the capsule; a rerun regenerates the figures and outputs byte for byte.
 
 ## What is not here, and why
@@ -33,8 +36,9 @@ file in the capsule; a rerun regenerates the figures and outputs byte for byte.
 The preprint states what it withholds (its section 1.3): the as-built island, the reader
 coil, the bench's absolute frequencies and distances, the correction used with the steel
 plane, and the amended foreign-conductor flag. They are the subject of filed patent
-applications. This repository follows the same line. The raw ledger and the
-pre-registration documents are sealed under the hashes given in the preprint.
+applications. This repository follows the same line. The raw ledger is
+sealed under the hashes given in the preprint, the pre-registration documents under those
+listed in `capsules/gate1/prereg/criteria_and_rules_excerpt.md`.
 
 ## Licence
 
