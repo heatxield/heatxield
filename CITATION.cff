@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the preprint."
+title: "HeatXield: wireless readout of a passive island at heat-shield-tile standoff"
+authors:
+  - family-names: Durand
+    given-names: Luc
+    orcid: "https://orcid.org/0009-0000-9066-3665"
+    affiliation: "MatIntel, Lisboa, Portugal"
+preferred-citation:
+  type: article
+  title: "Wireless readout of a passive island at heat-shield-tile standoff: a hardware test of the over-coupled reading"
+  authors:
+    - family-names: Durand
+      given-names: Luc
+      orcid: "https://orcid.org/0009-0000-9066-3665"
+  year: 2026
+  month: 11
+  version: "0.20"
+  doi: "10.5281/zenodo.24531901"
+  notes: "Preprint"

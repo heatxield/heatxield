@@ -1,0 +1,5 @@
+label,standoff_over_nominal,M_over_Mn,sd,as_built_prediction,cold_R2_offset_Keq
+closer,0.8261,1.11504,0.00012,1.115,-2.326
+nominal,1.0000,1.00000,0.00025,1.000,0.000
+farther,1.1672,0.90004,0.00006,0.910,0.486
+nominal_after_remount,0.9936,1.00025,0.00012,1.000,

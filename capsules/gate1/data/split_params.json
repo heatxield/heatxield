@@ -1,0 +1,24 @@
+{
+ "description": "Fig. 3 reading; dimensionless parameters. \"ledger\" = the fit of record as stored; \"refit\" = pairmodel.fit_pair on split_reading.csv.",
+ "Q1": 20.44978708561474,
+ "nu": 1.1800199316846043,
+ "reader_alone": {
+  "gain": 40.686547978512635,
+  "offset": -0.9876312302198136
+ },
+ "ledger": {
+  "rho": 0.19037912172161267,
+  "k": 0.3279717292612152,
+  "dC2": 0.1747645974856518,
+  "gain": 40.548591619449034,
+  "offset": -1.4991385036756795
+ },
+ "refit": {
+  "rho": 0.1907060959895022,
+  "k": 0.3281985977458774,
+  "dC2": 0.17503472111366408,
+  "gain": 40.577098615875784,
+  "offset": -1.5157626497162862,
+  "rms_residual_over_rms_signal": 0.01617605270027701
+ }
+}

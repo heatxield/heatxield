@@ -1,0 +1,30 @@
+== refit_split.py
+Fig. 3 reading — dimensionless blank-pinned fit (Q1 = 20.450 and nu = 1.1800 held from the blank)
+param          ledger        refit refit/ledger-1
+rho          0.190379     0.190706    +1.72e-03
+k            0.327972     0.328199    +6.92e-04
+dC2          0.174765     0.175035    +1.55e-03
+gain        40.548592    40.577102    +7.03e-04
+offset      -1.499139    -1.515764    +1.11e-02
+r.m.s. residual / r.m.s. signal = 0.0162  (the static fixture misfit; the per-point noise is ~1e-3)
+kelvin-equivalent of the rho difference: +0.477 K
+Note: the implementation of record stops short of the least-squares minimum along a flat direction by a
+factor that is constant within a data set (see README, "Reproduction"); differences and ratios are unaffected.
+
+== fig_split.py
+fig_split: maxima at x = [0.902 1.295]
+
+== fig_sens.py
+fig_sens: r.m.s. signature ratios M/R2 = 3.52, dC2/R2 = 4.76
+
+== fig_at2_ladder.py
+fig_at2_ladder ok
+
+== fig_at3.py
+fig_at3 ok
+
+== fig_at4.py
+fig_at4: perturbed-block dC2 term +3.45e-04, R2 term -0.227 K-eq
+
+== fig_adev.py
+Allan deviation (mK-eq): unattended [28.0, 45.1, 61.6, 87.7, 88.6, 63.2] at [1, 2, 3, 5, 6, 10] reads; repeat set [45.9, 59.9, 87.1] at [1, 2, 4] reads

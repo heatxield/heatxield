@@ -1,0 +1,13 @@
+{
+ "description": "Fig. 2 reading; dimensionless fitted point at which the signatures are evaluated.",
+ "Q1": 43.206987542453945,
+ "nu": 1.1252876479923932,
+ "rho": 0.18350127416293477,
+ "k": 0.3369693506314792,
+ "dC2": 0.1672193378993075,
+ "gain": 56.48603222768816,
+ "offset": -0.4430955359894105,
+ "x_min": 0.8094174310120723,
+ "x_max": 1.5596091963403345,
+ "n_points": 701
+}

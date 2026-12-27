@@ -1,1 +1,49 @@
-# heatxield
+# HeatXield
+
+Wireless non-destructive evaluation of reusable heat-shield tiles: reading the resistance of
+a passive, chipless island beneath a tile with an inductively coupled reader operated in the
+over-coupled regime.
+
+This repository mirrors what has been published. The versions of record are the Zenodo
+deposits; each folder gives its DOI.
+
+L. Durand, MatIntel, Lisboa — luc@matintel.ai — ORCID 0009-0000-9066-3665
+
+## Contents
+
+| Path | What it is | Version of record |
+|---|---|---|
+| `papers/MatIntel_TechNote1_rev3.pdf` | Technical Note 1: the method on a numerical model, and seven acceptance tests committed before any hardware existed (Gate 0) | doi:10.5281/zenodo.22863846 |
+| `papers/Durand_2026_Gate1_preprint_v0.20.pdf` | Gate 1 preprint: the seven tests on a hardware bench | doi:10.5281/zenodo.24531901 |
+| `capsules/gate1/` | Gate 1 capsule: the data behind the preprint's figures, the estimator in dimensionless form, one script per figure | doi:10.5281/zenodo.24533181 |
+
+The Gate 0 reproduction capsule (simulator, fit library, validation suite) is at
+doi:10.5281/zenodo.22092567.
+
+## Reproduce the Gate 1 figures
+
+    cd capsules/gate1
+    python3 scripts/run_all.py        # needs numpy, scipy, matplotlib
+
+Every number printed is one the preprint reports. `HASHES.txt` lists the SHA-256 of every
+file in the capsule; a rerun regenerates the figures and outputs byte for byte.
+
+## What is not here, and why
+
+The preprint states what it withholds (its section 1.3): the as-built island, the reader
+coil, the bench's absolute frequencies and distances, the correction used with the steel
+plane, and the amended foreign-conductor flag. They are the subject of filed patent
+applications. This repository follows the same line. The raw ledger and the
+pre-registration documents are sealed under the hashes given in the preprint.
+
+## Licence
+
+Code: MIT (`LICENSE`). Text, data and figures: CC BY 4.0. The capsule carries its own
+`LICENSE.md` with the same terms.
+
+Patent pending: see `PATENTS.md`. The licences are copyright licences only and grant no
+rights under any patent or patent application.
+
+## Contact
+
+Questions, reproductions and errors found: open an issue, or write to luc@matintel.ai.
