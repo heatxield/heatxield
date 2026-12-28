@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this capsule, please cite it as below, together with the accompanying technical note (doi:10.5281/zenodo.22863846)."
+title: "MatIntel Technical Note 1 — reproduction capsule: fit library, validation suite, circuit simulator"
+authors:
+  - family-names: "Durand"
+    given-names: "Luc"
+    orcid: "https://orcid.org/0009-0000-9066-3665"
+    affiliation: "MatIntel, Lisboa, Portugal"
+version: "1.0.2"
+doi: "10.5281/zenodo.22092566"
+date-released: "2026-12-27"
+license: "MIT"
+keywords:
+  - "passive sensing"
+  - "chipless"
+  - "coupled resonators"
+  - "over-coupled regime"
+  - "non-destructive evaluation"
+  - "through-metal"
+abstract: "Code capsule accompanying MatIntel Technical Note 1. Regenerates every computed figure and every pre-registered acceptance-test threshold in the note with one command: the two-resonator fit library, its 400-case validation suite, and the circuit simulator."
